@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Please, five more minutes: midnight me set you in a fit of optimism, "
-    "and he does not speak for this department."
+    "Five more minutes, please: the optimistic idiot who set you last night "
+    "was fired for gross optimism."
 )
 
 
